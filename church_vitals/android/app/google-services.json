@@ -1,0 +1,230 @@
+{
+  "project_info": {
+    "project_number": "463210577290",
+    "project_id": "church-vitals-e2af1",
+    "storage_bucket": "church-vitals-e2af1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463210577290:android:8af096f0bcecf5e22d9c73",
+        "android_client_info": {
+          "package_name": "com.churchvitals.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "463210577290-d7n29r7pjgvu6f0vk5se97e16svf38lg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.churchvitals.app",
+            "certificate_hash": "2bad40ed5b6021df0457061213de0613428628ec"
+          }
+        },
+        {
+          "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGAyAjMKjBkpszvx6V9JgJ95lH2lSuKnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "463210577290-dpcei6cfbd5q9puki2e92qflcrck3v1r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.churchvitals.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463210577290:android:0ba7e5b798fb01f82d9c73",
+        "android_client_info": {
+          "package_name": "com.churchvitals.app.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "463210577290-k4r8m6d4r9d4kesso4qdu0u78c43l4la.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.churchvitals.app.dev",
+            "certificate_hash": "2bad40ed5b6021df0457061213de0613428628ec"
+          }
+        },
+        {
+          "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGAyAjMKjBkpszvx6V9JgJ95lH2lSuKnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "463210577290-dpcei6cfbd5q9puki2e92qflcrck3v1r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.churchvitals.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463210577290:android:fda852f0b0d1d9642d9c73",
+        "android_client_info": {
+          "package_name": "com.churchvitals.app.stg"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "463210577290-tg1vttnj20n5fakgca5qbusvsm83vjnr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.churchvitals.app.stg",
+            "certificate_hash": "2bad40ed5b6021df0457061213de0613428628ec"
+          }
+        },
+        {
+          "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGAyAjMKjBkpszvx6V9JgJ95lH2lSuKnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "463210577290-dpcei6cfbd5q9puki2e92qflcrck3v1r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.churchvitals.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463210577290:android:8af096f0bcecf5e22d9c73",
+        "android_client_info": {
+          "package_name": "com.churchvitals.app.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "463210577290-d7n29r7pjgvu6f0vk5se97e16svf38lg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.churchvitals.app",
+            "certificate_hash": "2bad40ed5b6021df0457061213de0613428628ec"
+          }
+        },
+        {
+          "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGAyAjMKjBkpszvx6V9JgJ95lH2lSuKnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "463210577290-dpcei6cfbd5q9puki2e92qflcrck3v1r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.churchvitals.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463210577290:android:8af096f0bcecf5e22d9c73",
+        "android_client_info": {
+          "package_name": "com.churchvitals.app.stg"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "463210577290-d7n29r7pjgvu6f0vk5se97e16svf38lg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.churchvitals.app",
+            "certificate_hash": "2bad40ed5b6021df0457061213de0613428628ec"
+          }
+        },
+        {
+          "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGAyAjMKjBkpszvx6V9JgJ95lH2lSuKnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "463210577290-2ds6hvbrt5i71cg6jctqe1ocb7qhbsv7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "463210577290-dpcei6cfbd5q9puki2e92qflcrck3v1r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.churchvitals.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

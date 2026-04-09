@@ -1,0 +1,142 @@
+Analyzing admin_template_builder_page.dart...
+
+  error - admin_template_builder_page.dart:22:16 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:24:11 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:28:23 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:29:26 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:32:28 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:37:23 - The method 'setState' isn't defined for the type 'AdminTemplateBuilderPage'. Try correcting the name to the name of an existing method, or defining a method named 'setState'. - undefined_method
+  error - admin_template_builder_page.dart:37:38 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:38:22 - The method 'setState' isn't defined for the type 'AdminTemplateBuilderPage'. Try correcting the name to the name of an existing method, or defining a method named 'setState'. - undefined_method
+  error - admin_template_builder_page.dart:38:37 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:42:16 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:46:21 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:58:29 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:61:36 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:70:27 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:73:41 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:83:27 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:94:32 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:105:34 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:121:16 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:123:11 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:127:23 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:128:26 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:131:28 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:136:23 - The method 'setState' isn't defined for the type '_TemplateBuilderView'. Try correcting the name to the name of an existing method, or defining a method named 'setState'. - undefined_method
+  error - admin_template_builder_page.dart:136:38 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:137:22 - The method 'setState' isn't defined for the type '_TemplateBuilderView'. Try correcting the name to the name of an existing method, or defining a method named 'setState'. - undefined_method
+  error - admin_template_builder_page.dart:137:37 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:141:16 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:145:21 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:157:29 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:160:36 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:169:27 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:172:41 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:182:27 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:193:32 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:204:34 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1454:16 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1456:11 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1460:23 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1461:26 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1464:28 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1469:23 - The method 'setState' isn't defined for the type '_RecursiveFieldBuilder'. Try correcting the name to the name of an existing method, or defining a method named 'setState'. - undefined_method
+  error - admin_template_builder_page.dart:1469:38 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1470:22 - The method 'setState' isn't defined for the type '_RecursiveFieldBuilder'. Try correcting the name to the name of an existing method, or defining a method named 'setState'. - undefined_method
+  error - admin_template_builder_page.dart:1470:37 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1474:16 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1478:21 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1490:29 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1493:36 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1502:27 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1505:41 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1515:27 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1526:32 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1537:34 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1564:23 - The getter 'isSelected' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'isSelected', correcting the name to the name of an existing getter, or defining a getter or field named 'isSelected'. - undefined_getter
+  error - admin_template_builder_page.dart:1566:11 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1570:30 - The getter 'isSelected' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'isSelected', correcting the name to the name of an existing getter, or defining a getter or field named 'isSelected'. - undefined_getter
+  error - admin_template_builder_page.dart:1571:33 - The getter 'isSelected' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'isSelected', correcting the name to the name of an existing getter, or defining a getter or field named 'isSelected'. - undefined_getter
+  error - admin_template_builder_page.dart:1574:35 - The getter 'isSelected' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'isSelected', correcting the name to the name of an existing getter, or defining a getter or field named 'isSelected'. - undefined_getter
+  error - admin_template_builder_page.dart:1579:38 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1580:37 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1584:23 - The getter 'onTap' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'onTap', correcting the name to the name of an existing getter, or defining a getter or field named 'onTap'. - undefined_getter
+  error - admin_template_builder_page.dart:1588:28 - The getter 'isSelected' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'isSelected', correcting the name to the name of an existing getter, or defining a getter or field named 'isSelected'. - undefined_getter
+  error - admin_template_builder_page.dart:1600:36 - The getter 'isSelected' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'isSelected', correcting the name to the name of an existing getter, or defining a getter or field named 'isSelected'. - undefined_getter
+  error - admin_template_builder_page.dart:1603:36 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1612:34 - The getter 'title' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'title', correcting the name to the name of an existing getter, or defining a getter or field named 'title'. - undefined_getter
+  error - admin_template_builder_page.dart:1615:48 - The getter 'isSelected' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'isSelected', correcting the name to the name of an existing getter, or defining a getter or field named 'isSelected'. - undefined_getter
+  error - admin_template_builder_page.dart:1625:34 - The getter 'fieldCount' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'fieldCount', correcting the name to the name of an existing getter, or defining a getter or field named 'fieldCount'. - undefined_getter
+  error - admin_template_builder_page.dart:1636:39 - The getter 'fieldCount' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'fieldCount', correcting the name to the name of an existing getter, or defining a getter or field named 'fieldCount'. - undefined_getter
+  error - admin_template_builder_page.dart:1647:41 - The getter 'isSelected' isn't defined for the type '_RegroupPickerDialog'. Try importing the library that defines 'isSelected', correcting the name to the name of an existing getter, or defining a getter or field named 'isSelected'. - undefined_getter
+  error - admin_template_builder_page.dart:1671:16 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1673:11 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1677:23 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1678:26 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1681:28 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1686:23 - The method 'setState' isn't defined for the type '_MoveSectionPickerDialog'. Try correcting the name to the name of an existing method, or defining a method named 'setState'. - undefined_method
+  error - admin_template_builder_page.dart:1686:38 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1687:22 - The method 'setState' isn't defined for the type '_MoveSectionPickerDialog'. Try correcting the name to the name of an existing method, or defining a method named 'setState'. - undefined_method
+  error - admin_template_builder_page.dart:1687:37 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1691:16 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1695:21 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1707:29 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1710:36 - Undefined name '_hovered'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1719:27 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1722:41 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1732:27 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1743:32 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - admin_template_builder_page.dart:1754:34 - Undefined name 'widget'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+warning - admin_template_builder_page.dart:116:7 - The declaration '_TemplateBuilderView' isn't referenced. Try removing the declaration of '_TemplateBuilderView'. - unused_element
+warning - admin_template_builder_page.dart:214:10 - The declaration '_buildDesktopLayout' isn't referenced. Try removing the declaration of '_buildDesktopLayout'. - unused_element
+warning - admin_template_builder_page.dart:573:10 - The declaration '_buildMobileLayout' isn't referenced. Try removing the declaration of '_buildMobileLayout'. - unused_element
+warning - admin_template_builder_page.dart:1380:16 - The declaration '_editSelf' isn't referenced. Try removing the declaration of '_editSelf'. - unused_element
+warning - admin_template_builder_page.dart:1390:16 - The declaration '_addSubField' isn't referenced. Try removing the declaration of '_addSubField'. - unused_element
+warning - admin_template_builder_page.dart:1399:8 - The declaration '_updateSubField' isn't referenced. Try removing the declaration of '_updateSubField'. - unused_element
+warning - admin_template_builder_page.dart:1405:8 - The declaration '_deleteSubField' isn't referenced. Try removing the declaration of '_deleteSubField'. - unused_element
+warning - admin_template_builder_page.dart:1411:8 - The declaration '_reorderSubFields' isn't referenced. Try removing the declaration of '_reorderSubFields'. - unused_element
+warning - admin_template_builder_page.dart:1419:8 - The declaration '_duplicateSub' isn't referenced. Try removing the declaration of '_duplicateSub'. - unused_element
+warning - admin_template_builder_page.dart:1427:8 - The declaration '_showRegroupPicker' isn't referenced. Try removing the declaration of '_showRegroupPicker'. - unused_element
+warning - admin_template_builder_page.dart:1438:8 - The declaration '_showMoveSectionPicker' isn't referenced. Try removing the declaration of '_showMoveSectionPicker'. - unused_element
+warning - admin_template_builder_page.dart:1560:21 - The value of the field '_selected' isn't used. Try removing the field, or using it. - unused_field
+   info - admin_template_builder_page.dart:10:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - admin_template_builder_page.dart:11:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - admin_template_builder_page.dart:25:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:30:24 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:62:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:124:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:129:24 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:161:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:416:17 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - admin_template_builder_page.dart:438:48 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:547:15 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - admin_template_builder_page.dart:711:13 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - admin_template_builder_page.dart:730:81 - The line length exceeds the 80-character limit. Try breaking the line across multiple lines. - lines_longer_than_80_chars
+   info - admin_template_builder_page.dart:762:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:767:24 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:799:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:905:5 - Unnecessary duplication of receiver. Try using a cascade to avoid the duplication. - cascade_invocations
+   info - admin_template_builder_page.dart:927:30 - Invalid assignment to the parameter 'newIndex'. Try using a local variable in place of the parameter. - parameter_assignments
+   info - admin_template_builder_page.dart:947:41 - Unnecessary use of a 'double' literal. Try using an 'int' literal. - prefer_int_literals
+   info - admin_template_builder_page.dart:1198:5 - Unnecessary duplication of receiver. Try using a cascade to avoid the duplication. - cascade_invocations
+   info - admin_template_builder_page.dart:1216:30 - Invalid assignment to the parameter 'newIndex'. Try using a local variable in place of the parameter. - parameter_assignments
+   info - admin_template_builder_page.dart:1238:59 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:1253:81 - The line length exceeds the 80-character limit. Try breaking the line across multiple lines. - lines_longer_than_80_chars
+   info - admin_template_builder_page.dart:1294:47 - Unnecessary use of a 'double' literal. Try using an 'int' literal. - prefer_int_literals
+   info - admin_template_builder_page.dart:1407:5 - Unnecessary duplication of receiver. Try using a cascade to avoid the duplication. - cascade_invocations
+   info - admin_template_builder_page.dart:1412:30 - Invalid assignment to the parameter 'newIndex'. Try using a local variable in place of the parameter. - parameter_assignments
+   info - admin_template_builder_page.dart:1431:7 - 'Future'-returning calls in a non-'async' function. Try converting the enclosing function to be 'async' and then 'await' the future, or wrap the expression in 'unawaited'. - discarded_futures
+   info - admin_template_builder_page.dart:1445:7 - 'Future'-returning calls in a non-'async' function. Try converting the enclosing function to be 'async' and then 'await' the future, or wrap the expression in 'unawaited'. - discarded_futures
+   info - admin_template_builder_page.dart:1457:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:1462:24 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:1494:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:1548:81 - The line length exceeds the 80-character limit. Try breaking the line across multiple lines. - lines_longer_than_80_chars
+   info - admin_template_builder_page.dart:1567:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:1572:24 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:1604:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:1674:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:1679:24 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - admin_template_builder_page.dart:1711:57 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+138 issues found.

@@ -1,0 +1,54 @@
+name: church_vitals
+description: A local-first church data monitoring platform
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+  flutter: ^3.41.0
+
+dependencies:
+  auto_route: ^11.1.0
+  bloc: ^9.2.0
+  cloud_firestore: ^6.2.0
+  connectivity_plus: ^7.1.0
+  drift: ^2.32.1
+  equatable: ^2.0.8
+  firebase_auth: ^6.3.0
+  firebase_core: ^4.6.0
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+  flutter_bloc: ^9.1.1
+  flutter_localizations:
+    sdk: flutter
+  freezed_annotation: ^3.1.0
+  get_it: ^9.2.1
+  google_sign_in: ^7.2.0
+  injectable: ^2.7.1+4
+  intl: ^0.20.2
+  json_annotation: ^4.11.0
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  sqlite3: ^3.3.0
+  sqlite3_flutter_libs: ^0.6.0+eol
+  universal_html: ^2.3.0
+
+dev_dependencies:
+  auto_route_generator: ^10.5.0
+  bloc_lint: ^0.4.0
+  bloc_test: ^10.0.0
+  bloc_tools: ^0.1.0-dev.23
+  build_runner: ^2.13.1
+  drift_dev: ^2.32.1
+  flutter_test:
+    sdk: flutter
+  freezed: ^3.2.5
+  injectable_generator: ^2.12.1
+  json_serializable: ^6.13.1
+  mocktail: ^1.0.4
+  very_good_analysis: ^10.2.0
+
+flutter:
+  generate: true
+  uses-material-design: true

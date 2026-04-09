@@ -1,0 +1,69 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    function isPastor() {
+      return isAuthenticated() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role in ['admin', 'pastor'];
+    }
+
+    function isClerk() {
+      return isAuthenticated() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role in ['admin', 'pastor', 'clerk'];
+    }
+
+    // Districts — read-only for authenticated users
+    match /districts/{districtId} {
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+    }
+
+    // Churches — read-only for authenticated users
+    match /churches/{churchId} {
+      allow read: if isAuthenticated();
+      allow write: if isAdmin() || isPastor();
+    }
+
+    // Reports — clerks can write their own church; pastors read all in district
+    match /reports/{reportId} {
+      allow read: if isAuthenticated();
+      allow create: if isClerk();
+      allow update: if isClerk() &&
+        resource.data.status in ['draft', 'submitted'];
+      allow delete: if isAdmin();
+    }
+
+    // Users — each user reads their own doc; admin reads all
+    match /users/{userId} {
+      allow read: if request.auth.uid == userId || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // CMS Templates & Schemas
+    match /templates/{document=**} {
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+    }
+    match /schemas/{document=**} {
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+    }
+
+    // ── DEV OVERRIDE ──────────────────────────────────────────────────────────
+    // TODO: Remove before production. Allows full read/write while auth is bypassed.
+    // match /{document=**} {
+    //   allow read, write: if true;
+    // }
+  }
+}

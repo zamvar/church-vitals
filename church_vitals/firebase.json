@@ -1,0 +1,44 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "church-vitals-e2af1",
+          "appId": "1:463210577290:android:8af096f0bcecf5e22d9c73",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "church-vitals-e2af1",
+          "appId": "1:463210577290:ios:3cfc2bba2790265a2d9c73",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "church-vitals-e2af1",
+          "appId": "1:463210577290:ios:3cfc2bba2790265a2d9c73",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "church-vitals-e2af1",
+          "configurations": {
+            "android": "1:463210577290:android:8af096f0bcecf5e22d9c73",
+            "ios": "1:463210577290:ios:3cfc2bba2790265a2d9c73",
+            "macos": "1:463210577290:ios:3cfc2bba2790265a2d9c73",
+            "web": "1:463210577290:web:ae948a93050533ea2d9c73",
+            "windows": "1:463210577290:web:a9b89bf38d7f77732d9c73"
+          }
+        }
+      }
+    }
+  }
+}
